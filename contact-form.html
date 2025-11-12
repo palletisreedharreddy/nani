@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Contact Form</title>
+  <style>
+    :root {
+      --panel: #083a52; 
+      --panel-2: #0b4d6b;
+      --label: #f4f8fb;
+      --error: #e11d48;
+      --input-border: #cfdce4;
+      --placeholder: #a4b6c3;
+      --btn: #0098e0;
+      --btn-hover: #007bb5;
+      --radius: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    /* ✅ Outer wrapper */
+    .form-section {
+      background: #f2f6f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    /* ✅ Inner box */
+    .form-box {
+      width: min(950px, 100%);
+      background: linear-gradient(180deg, var(--panel), var(--panel-2));
+      color: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+
+    form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px 25px;
+    }
+
+    .form-group {
+      display: block;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: var(--label);
+    }
+
+    label .req {
+      color: var(--error);
+      margin-left: 4px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid var(--input-border);
+      border-radius: var(--radius);
+      outline: none;
+      font-size: 1rem;
+      color: #1e2a35;
+    }
+
+    input::placeholder, textarea::placeholder {
+      color: var(--placeholder);
+    }
+
+    input:focus, textarea:focus {
+      border-color: #70b8e5;
+      box-shadow: 0 0 4px rgba(0, 152, 224, 0.4);
+    }
+
+    textarea {
+      height: 120px;
+      resize: vertical;
+    }
+
+    .form-full {
+      grid-column: 1 / -1;
+    }
+
+    .form-btn {
+      grid-column: 1 / -1;
+      background: var(--btn);
+      color: white;
+      border: none;
+      padding: 12px;
+      font-size: 1.05rem;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: background 0.3s;
+      font-weight: 600;
+    }
+
+    .form-btn:hover {
+      background: var(--btn-hover);
+    }
+
+    @media (max-width: 700px) {
+      form {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ✅ HTML structure -->
+  <div class="form-section">
+    <div class="form-box">
+      <h2>Project Contact Form</h2>
+
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <div class="form-group">
+          <input type="hidden" name="access_key" value="11f4d967-9885-4454-a515-f3246e07e641">
+          <label for="name">Name <span class="req">*</span></label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Address <span class="req">*</span></label>
+          <input type="text" id="address" name="address" placeholder="Enter your address" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Gmail <span class="req">*</span></label>
+          <input type="email" id="email" name="email" placeholder="Enter your Gmail" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number <span class="req">*</span></label>
+          <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+        </div>
+
+        <div class="form-group form-full">
+          <label for="project">Project Name <span class="req">*</span></label>
+          <input type="text" id="project" name="project" placeholder="Enter your project name" required>
+        </div>
+
+        <div class="form-group form-full">
+          <label for="message">Message <span class="req">*</span></label>
+          <textarea id="message" name="message" placeholder="Start typing here..." required></textarea>
+        </div>
+
+        <button type="submit" class="form-btn">Submit</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>

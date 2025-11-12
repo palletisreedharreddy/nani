@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css.css">
+    <script src="app.js" defer></script>
+     <script src="nav.js" defer></script>
+      <script src="form.js" defer></script>
+       <script src="src.js" defer></script>
+       
+
+    <title>RS Infra</title>
+</head>
+
+<header class="main-header">
+    <div class="carnor">
+        <img src="image5.jpg" alt="Company Logo">
+        <p>RS Infra</p>
+    </div>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+    <div class="banner">
+        <nav class="nav-buttons" id="navButtons">
+            <button onclick="showContent('home')">Home</button>
+            <div class="dropdown">
+                <button onclick="showContent('About Us')">About Us</button>
+                <div class="dropdown-content">
+                    <div onclick="showContent('who')">Who We Are</div>
+                    <div onclick="showContent('vision')">Vision & Values</div>
+                </div>
+            </div>
+            <div class="sectors">
+                <button onclick="showContent('Sectors')">Sectors</button>
+                <div class="sectors-content">
+                    <div onclick="showContent('urban')">Urban Area Infrastructure</div>
+                    <div onclick="showContent('water')">Water Projects</div>
+                    <div onclick="showContent('transportation')">Transportation</div>
+                    <div onclick="showContent('hospitals')">Hospitals & Schools</div>
+                    <div onclick="showContent('earth work')">Earth Work</div>
+                </div>
+            </div>
+            <button onclick="showContent('contact')">Contact Us</button>
+        </nav>
+    </div>
+</header>
+
+    <main class="content-container">
+        <div id="aboutContent">
+            </div>
+    </main>
+    
